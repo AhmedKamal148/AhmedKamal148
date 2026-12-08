@@ -65,7 +65,19 @@ final class AhmedKamal extends Engineer
 
 ---
 
-### 🚀 Featured projects
+### 💼 Work projects &nbsp;<sub>(Areeb Innovative Technologies — private repos)</sub>
+
+| Project | Stack | What I do there |
+|---|---|---|
+| **Kuiper — Backend** | ![PHP](https://img.shields.io/badge/PHP_8.3-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel_12-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Pest](https://img.shields.io/badge/Pest-F472B6?style=flat-square&logo=pest&logoColor=white) | Multi-tenant SaaS API: workflow engine, dynamic form builder, project types & custom fields, permissions |
+| **Kuiper — Web** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Nx](https://img.shields.io/badge/Nx-143055?style=flat-square&logo=nx&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) | Admin & workspace dashboards, workflow and form screens, bilingual (AR/EN) inputs |
+| **Kuiper — Mobile** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | Mobile client for the same platform |
+| **Angular multi-language input** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) | Shared package for one input that edits several languages at once |
+| [**design_patterns**](https://github.com/kamal-at-areeb/design_patterns) | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) | Design patterns explained with Laravel examples |
+
+---
+
+### 🚀 Personal projects
 
 | Project | Stack | What it is |
 |---|---|---|
@@ -81,10 +93,8 @@ final class AhmedKamal extends Engineer
 
 <p align="center">
   <a href="https://github.com/AhmedKamal148"><img src="https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <!-- TODO: put your real links, then uncomment
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-4f46e5?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  -->
+  <a href="https://www.linkedin.com/in/ahmedkamal97/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/kamal-at-areeb"><img src="https://img.shields.io/badge/Work_GitHub-4f46e5?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 <p align="center">
